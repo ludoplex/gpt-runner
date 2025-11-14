@@ -48,8 +48,8 @@
   "dependencies": {
     "@nicepkg/gpt-runner-shared": "workspace:*",
     "ignore": "^5.2.4",
-    "langchain": "^0.0.112",
+    "langchain": "^0.2.19",
     "unconfig": "^0.3.9",
-    "zod": "^3.21.4"
+    "zod": "^3.22.3"
   }
 }
